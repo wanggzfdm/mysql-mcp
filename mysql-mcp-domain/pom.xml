@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.mcp</groupId>
+        <artifactId>mysql-mcp-server-parent</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>mysql-mcp-domain</artifactId>
+    <packaging>jar</packaging>
+    <name>MCP MySQL Domain</name>
+    <description>Domain layer - Pure business logic, no external dependencies</description>
+
+    <dependencies>
+        <!-- Domain 层不依赖任何 Spring/JDBC 等外部框架 -->
+    </dependencies>
+</project>

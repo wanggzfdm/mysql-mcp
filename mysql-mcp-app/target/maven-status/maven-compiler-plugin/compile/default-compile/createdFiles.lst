@@ -1,0 +1,17 @@
+com/mcp/mysql/app/mcp/McpMessage.class
+META-INF/spring-configuration-metadata.json
+com/mcp/mysql/app/mcp/McpMessage$Request.class
+com/mcp/mysql/app/mcp/McpMessage$InitializeResult$Builder.class
+com/mcp/mysql/app/mcp/McpMessage$Error$Builder.class
+com/mcp/mysql/app/mcp/McpJsonRpcHandler.class
+com/mcp/mysql/app/mcp/McpMessage$InitializeResult.class
+com/mcp/mysql/app/mcp/McpMessage$Response.class
+com/mcp/mysql/app/mcp/McpSseHandler.class
+com/mcp/mysql/app/mcp/McpMessage$Error.class
+com/mcp/mysql/app/McpMysqlApplication.class
+com/mcp/mysql/app/mcp/McpMessage$ServerInfo.class
+com/mcp/mysql/app/mcp/McpController.class
+com/mcp/mysql/app/mcp/McpMessage$ServerInfo$Builder.class
+com/mcp/mysql/app/mcp/McpMessage$Tool.class
+com/mcp/mysql/app/mcp/McpMessage$Response$Builder.class
+com/mcp/mysql/app/DomainConfig.class

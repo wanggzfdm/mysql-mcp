@@ -1,0 +1,24 @@
+{
+  "groups": [
+    {
+      "name": "mcp.query.allowed-tables",
+      "type": "com.mcp.mysql.domain.AllowedTableRegistry",
+      "sourceType": "com.mcp.mysql.app.DomainConfig",
+      "sourceMethod": "allowedTableRegistry()"
+    },
+    {
+      "name": "mcp.query.policy",
+      "type": "com.mcp.mysql.domain.QueryPolicy",
+      "sourceType": "com.mcp.mysql.app.DomainConfig",
+      "sourceMethod": "queryPolicy()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "mcp.query.allowed-tables.allowed-tables",
+      "type": "java.util.Set<java.lang.String>",
+      "sourceType": "com.mcp.mysql.domain.AllowedTableRegistry"
+    }
+  ],
+  "hints": []
+}

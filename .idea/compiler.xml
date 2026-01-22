@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="mysql-mcp-app" />
+        <module name="mysql-mcp-infrastructure" />
+        <module name="mysql-mcp-domain" />
+        <module name="mysql-mcp-application" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="mysql-mcp-app" options="-parameters" />
+      <module name="mysql-mcp-application" options="-parameters" />
+      <module name="mysql-mcp-domain" options="-parameters" />
+      <module name="mysql-mcp-infrastructure" options="-parameters" />
+      <module name="mysql-mcp-server" options="" />
+    </option>
+  </component>
+</project>

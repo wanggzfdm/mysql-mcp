@@ -1,0 +1,45 @@
+# Spring Boot 配置
+spring:
+  application:
+    name: mysql-mcp-server
+  # Web 服务器配置
+  web:
+    resources:
+      add-mappings: false
+
+# MySQL 数据源配置
+mysql:
+  datasource:
+    url: jdbc:mysql://192.168.14.61:3312/mcp-park?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull
+    username: ibseop_adm
+    password: fgh@29&2rV
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+# MCP 查询策略配置
+mcp:
+  query:
+    policy:
+      # 单次查询最大返回行数
+      max-rows: 500
+      # 单次查询最大执行时间（毫秒）
+      max-execution-time-ms: 3000
+      # 是否启用敏感字段脱敏
+      enable-sensitive-masking: true
+
+    # 允许查询的表白名单（留空表示禁用白名单模式）
+    allowed-tables:
+      # - users
+      # - orders
+      # - products
+
+# Web 服务器配置
+server:
+  port: 11890
+
+# 日志配置
+logging:
+  level:
+    com.mcp.mysql: INFO
+    org.springframework.jdbc: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
